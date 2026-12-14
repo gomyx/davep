@@ -1,0 +1,4 @@
+[project]
+name = "davep"
+version = "0.1.0"
+description = "davep - dotted key for TOML files, in Python"
